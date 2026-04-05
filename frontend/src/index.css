@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .loading {
+    @apply flex justify-center items-center min-h-screen bg-gray-50;
+  }
+
+  .spinner {
+    @apply border-4 border-gray-200 border-t-primary-600 rounded-full w-10 h-10 animate-spin;
+  }
+
+  .error-message {
+    @apply bg-danger-50 text-danger-600 px-4 py-3 rounded-lg mb-4 border border-danger-200;
+  }
+
+  .success-message {
+    @apply bg-success-50 text-success-600 px-4 py-3 rounded-lg mb-4 border border-success-200;
+  }
+}
